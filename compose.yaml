@@ -1,0 +1,7 @@
+services:
+  motion_cam:
+    build: .
+    privileged: true
+    volumes:
+      - /run/udev:/run/udev:ro
+      - ./video_recordings:/app/video_recordings
