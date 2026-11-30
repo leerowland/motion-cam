@@ -17,7 +17,7 @@ motion_cooldown = 5 #seconds
 image_capture = 0.25 #seconds
 filming = False
 running = True
-directory = "/home/motioncam/motion_cam/video_recordings"
+directory = f"{os.path.dirname(os.path.abspath(__file__))}/video_recordings"
 
 def make_directory():
     os.makedirs(f"{directory}/{dt.now().strftime('%Y-%m-%d')}", exist_ok=True)
