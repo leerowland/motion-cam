@@ -10,7 +10,6 @@ from picamera2.outputs import PyavOutput
 
 import detector as det
 
-
 # Variables
 pixel_thrs = 20 # Change in brightness required to register as a pixel seeing movement.
 count_thrs = 500 # Number of pixels over the pixel threshold to register as a frame seeing movement.
