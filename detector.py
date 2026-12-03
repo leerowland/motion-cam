@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def is_moving(difference, pixel_thrs, count_thrs):
     """Returns True if the frame is deemed to be moving. This is when the 
     number of pixels with a brightness change over the pixel_thrs value, is 
